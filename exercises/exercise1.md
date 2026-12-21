@@ -1,4 +1,4 @@
-# Module 2 · Exercise 1: your personal statement on the use of AI
+#Exercise 1
 
 ## 1. What I have read
 - [x] I have read the fixed rules of the Learning Agreement.
