@@ -1,7 +1,7 @@
-Date : 15 Dec 2026
-Tool/Model : Gemini (Hydrogen)
-Fase : visualize
-Note: this conversation originally included screenshots of the Datawrapper chart, which are not embedded in this text export.
+- Date : 15 Dec 2026
+- Tool/Model : Gemini (Hydrogen)
+- Fase : visualize
+- Note: this conversation originally included screenshots of the Datawrapper chart, which are not embedded in this text export.
 
 # Question
 
