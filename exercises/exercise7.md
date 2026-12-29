@@ -16,5 +16,3 @@ Before uploading data to an online tool: for RAWGraphs, the official website sta
 6 tests: three tools or libraries (RAWGraphs, Datawrapper, matplotlib), in addition to sketching on paper.
 For the project work, tests 1 and 4 (using matplotlib) and tests 2 and 6 (using Datawrapper) were retained—representing two different tools, as required by the course guidelines.
 
-## Use of AI
-Test 1: I asked Gemini to write the Matplotlib code to help me set a monochrome color scale for the bars in the chart (this is permitted, as it falls under the visualization phase). This instance is documented in the appendix dedicated to the use of generative AI within my project.
