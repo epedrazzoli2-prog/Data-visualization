@@ -1,7 +1,164 @@
 - **Phase:** present data
-- **Date:** 26 Dec 2026
+- **Date:** 15 Dec 2026
 - **Tool/Model:** Gemini (Hydrogen)
+- Note: this conversation originally included screenshots of my slides, which are not embedded in this text export.
 
+## Question
+
+Sto preparando la slide di copertina del mio progetto finale in inglese (su turismo invernale, impianti di risalita e pernottamenti in Lombardia/Valtellina). Ti allego lo screenshot del template del corso.
+
+Aiutami a trovare un titolo e un sottotitolo adatti da mettere nella slide.
+
+## Answer
+
+In base alle istruzioni del template che hai allegato (e ai dati del tuo progetto su turismo invernale, impianti di risalita e pernottamenti in Lombardia/Valtellina), ecco come strutturare **Titolo** e **Sottotitolo** rigorosamente in inglese:
+
+### 1. Il Titolo (`[Title of your project work]`)
+Il template suggerisce: *"[Suggested] A title that says your answer"* — cioè un titolo dichiarativo breve che riassuma subito la risposta principale della tua ricerca, sul modello dell'esempio nella slide (*«Lake: the fewest visits, the most visits per resident»*).
+
+Scegli l'opzione più adatta a seconda di quale sia la tua domanda primaria (Q1):
+
+* **Se la tua Q1 riguarda il rapporto tra capacità degli impianti e pernottamenti (es. scatter plot):**
+  * *Lift capacity drives overnight stays, except in commuter resorts*
+  * oppure più sintetico: *Alta Valtellina turns lift capacity into stays; commuter hubs lag behind*
+* **Se la tua Q1 mette a confronto i poli principali sui pernottamenti / flussi turistici:**
+  * *Livigno leads overnight tourism, while closer resorts rely on day-trippers*
+  * oppure stile esempio del template: *Livigno: the highest lift capacity and the most overnight stays*
+
+### 2. Il Sottotitolo (`[Subtitle: the data, the place, the years]`)
+Il template richiede di specificare tre elementi precisi: **i dati, il luogo e gli anni** (es. *«Sports centres of an imaginary town, 2025»*).
+
+Puoi usare una di queste formule (adattando l'anno/gli anni esatti dei tuoi dataset):
+
+* *Ski lift capacity and tourist overnight stays in Lombardy, 2023* (oppure 2022–2023 / 2024)
+* *Winter tourism flows and ski resort infrastructure in Valtellina, 2023*
+* *Overnight stays and ski lift capacity across Lombardy’s mountain resorts, 2023*
+
+### Promemoria veloce prima di chiudere la slide
+* **Box rosa:** ricordati di cancellare il riquadro rosa in basso a sinistra (`DELETE BEFORE UPLOAD`) prima di esportare il PDF.
+* **Copertina:** inserisci nel riquadro in alto a sinistra (`[Cover image: one of your charts]`) il tuo grafico più chiaro e rappresentativo (ad esempio la mappa o lo scatter plot).
+
+Se mi scrivi esattamente la tua domanda primaria (Q1) e l'anno dei dataset, posso rifinire titolo e sottotitolo su misura!
+
+## Question
+
+Mi piace, ma devo sottolineare che l'analisi riguarda la **Provincia di Sondrio**. Inoltre, i miei dati coprono il periodo **2019–2025** e la mia **Q1** si concentra sul dominio di Livigno e dell'Alta Valtellina nei pernottamenti invernali.
+
+## Answer
+
+Ecco le proposte aggiornate in inglese, mettendo al centro la **Provincia di Sondrio** e allineando sia il messaggio della tua domanda primaria (Q1: il dominio di Livigno e dell'Alta Valtellina sui pernottamenti invernali) sia l'arco temporale reale dei dati (2019–2025):
+
+### 1. Il Titolo (`[Title of your project work]`)
+Scegli quello che risuona meglio con il grafico che metterai in copertina (mappa o barre):
+
+* **Opzione 1 (diretta e d'impatto, fedele alla Q1):** *Alta Valtellina dominates winter overnight stays across the Province of Sondrio*
+* **Opzione 2 (modello identico all'esempio del template, con Livigno protagonista):** *Livigno: the highest lift capacity and the most winter overnight stays in the Province of Sondrio*
+* **Opzione 3 (sintetica, lega subito impianti e turismo):** *Winter ski tourism in the Province of Sondrio concentrates in Livigno and Alta Valtellina*
+
+### 2. Il Sottotitolo (`[Subtitle: the data, the place, the years]`)
+Specifica i due dataset (dati), la provincia (luogo) e il periodo esatto (2019–2025):
+
+* *Winter tourist overnight stays and ski lift capacity in the Province of Sondrio, 2019–2025*
+* (oppure più compatto): *Ski lift infrastructure and winter overnight stays in the Province of Sondrio, 2019–2025*
+
+### Esempio completo pronto da incollare nella slide
+* **Title:** *Alta Valtellina dominates winter overnight stays across the Province of Sondrio*
+* **Subtitle:** *Winter tourist overnight stays and ski lift capacity in the Province of Sondrio, 2019–2025*
+
+*(Ricordati solo di sostituire i campi di destra con i tuoi dati reali, di inserire la mappa o il grafico a barre nel riquadro a sinistra e di cancellare il riquadro rosa `DELETE BEFORE UPLOAD` prima di esportare il PDF).*
+
+---
+- **Date: 16 Dec 2026**
+---
+
+
+## Question
+
+Aiutami ad impostare la seconda slide del PDF. Come mi consigli di strutturarla?
+
+## Answer
+
+Ecco come impostare la **Section 1 · Research questions** in inglese, coerente con il titolo della copertina, la mappa che hai inserito e tutte le regole del template (una domanda primaria in una sola frase, due o più domande secondarie numerate `Q2`, `Q3`..., e 2–3 righe su contesto e destinatari):
+
+### 1. Primary research question (`Q1`)
+Deve essere una sola frase, diretta, a cui i tuoi dati rispondono chiaramente e che si allinea al titolo della copertina (*Livigno: the highest lift capacity and the most winter overnight stays in the Province of Sondrio*):
+
+* **Q1:** *How does ski lift capacity relate to winter overnight stays across municipalities in the Province of Sondrio between 2019 and 2025, and which destinations dominate both?*
+* *(Alternativa più breve se vuoi concentrarti subito sul confronto tra comuni):* *Which municipalities in the Province of Sondrio combine the highest ski lift capacity with the most winter overnight stays from 2019 to 2025?*
+
+### 2. Secondary questions (`Q2`, `Q3`, `Q4`)
+Scegli o adatta queste tre domande secondarie in base ai grafici che presenterai nella *Section 6* (ogni grafico e ogni finding nella Sezione 5 dovrà riportare `Answers: Qn`):
+
+* **Q2:** *How are winter overnight stays distributed geographically across the Province of Sondrio, and how do municipalities with ski lifts compare to those without?*
+* **Q3:** *Does higher hourly lift capacity proportionally translate into more overnight stays, or do closer resorts rely more on day-trippers?*
+* **Q4:** *How did winter overnight stays in Livigno and the main ski municipalities evolve from 2019 to 2025, including the COVID-19 shock and post-pandemic recovery?*
+
+*(Nota: se non hai un grafico sull'andamento temporale 2019–2025 o sulla durata media del soggiorno, tieni solo le domande Q2 e Q3 effettivamente coperte dai tuoi grafici: il template richiede "Two or more secondary questions", e nella Sezione 7 dovrai rispondere a ciascuna una per una).*
+
+### 3. Context and audience
+Due o tre righe chiare sul perché la domanda è rilevante e a chi è rivolta:
+
+> **Context and audience**
+> Winter ski tourism is a key economic driver for the alpine municipalities of the Province of Sondrio, yet infrastructure and accommodation flows are heavily concentrated in a few hubs. Understanding where lift capacity converts into multi-day stays versus day trips helps local tourism boards, municipal administrators, and infrastructure planners target investments and sustainable mobility policies ahead of the Milan-Cortina 2026 Winter Olympics.
+
+### Promemoria veloce per questa slide
+* Cancella il riquadro rosa `DELETE BEFORE UPLOAD · instructions` prima di esportare il PDF.
+* Assicurati che ogni grafico nella *Section 6* riporti l'etichetta `Answers: Q1` (o `Q2`, `Q3`...) esattamente corrispondente ai numeri usati qui.
+
+## Question
+
+Le reserch question le avevo già preparate, mi serviva solo un'idea su cosa scrivere nell'ultimo paragrafo. Guarda l'allegato e contralla se c'è tutto.
+
+
+## Answer
+
+Le tre domande (`Q1`, `Q2`, `Q3`) sono scritte benissimo, chiare, in inglese e allineate tra loro, ma prima di considerarla definitiva controlla 4 dettagli importanti:
+
+1. **Numero di pagina in basso:** questa è la seconda slide del PDF (dopo la copertina), quindi in basso deve esserci **`2`** anziché `1` (ricordati di attivare la numerazione automatica delle pagine in Canva).
+2. **Coerenza tra titolo di copertina e `Q1`:** nella copertina hai scritto *"Livigno: the highest lift capacity and the most winter overnight stays..."* (che parla di entrambi i fattori insieme), mentre qui `Q1` chiede solo quali comuni hanno più pernottamenti (*overnight stays*) e sposta la capacità degli impianti (*lift transport capacity*) su `Q2`. Per renderle perfettamente allineate, in `Q1` puoi aggiungere anche la capacità degli impianti:
+   > *Which ski municipalities in the Province of Sondrio record the highest lift transport capacity and winter tourist overnight stays?*
+3. **Periodo temporale in `Q1` e `Q2`:** visto che in `Q3` hai specificato *between 2019 and 2025*, conviene aggiungere *between 2019 and 2025* (o *2019–2025*) anche in `Q1` e `Q2`, così è subito chiaro su quali anni sono calcolati i valori.
+4. **Riquadro "Context and audience" (Consigliato):** nel template ufficiale della *Section 1* c'è anche un quarto box chiamato `Context and audience` (2–3 righe sul perché queste domande sono importanti e per chi: es. amministratori locali, enti turistici e pianificazione della mobilità verso Milano-Cortina 2026). Non è marcato come *Rule* o *Template* ma come *Suggested*, quindi puoi lasciarlo fuori se preferisci più respiro visivo, oppure aggiungerlo in un piccolo riquadro in basso per completare la slide al 100%.
+
+## Question
+
+No, nella `Q1` non prendo in considerazione il numero di impianti. Però ho pensato che il titolo dovrebbe essere generale e centrare con tutte e tre le domande.
+
+## Answer
+
+Hai ragionissima: è più coerente e pulito tenere la `Q1` esattamente com'è (concentrata solo sulle presenze invernali nei comuni sciistici, senza mescolare la portata degli impianti che entra invece nella `Q2`) e adattare invece il titolo della copertina affinché abbracci tutte e tre le domande (`Q1`, `Q2` e `Q3`) — cioè classifica dei comuni, capacità degli impianti e crescita nel tempo!
+
+Ecco alcune proposte di titolo di copertina (in inglese, brevi, dichiarative e trasversali a tutto il lavoro) tra cui scegliere:
+
+* **Opzione 1 (sintetica, abbraccia impianti, crescita e primato dell'Alta Valtellina):** *Alta Valtellina leads Sondrio’s winter ski tourism in lift capacity, overnight stays, and post-pandemic growth*
+* **Opzione 2 (più compatta e d'impatto, sul modello dell'esempio del template):** *Livigno and Alta Valtellina: the highest lift capacity, overnight stays, and post-2020 growth in Sondrio*
+* **Opzione 3 (ancora più breve, focus sul messaggio generale del project work):** *Winter ski tourism in the Province of Sondrio concentrates and grows fastest in Alta Valtellina*
+
+In questo modo:
+1. La copertina riassume il quadro completo emerso da tutto il progetto.
+2. La Slide 2 (`Q1`, `Q2`, `Q3`) resta pulita, lineare e senza doppi quesiti (ricordati solo di aggiungere *between 2019 and 2025* anche in `Q1` e `Q2`, cambiare il numero di pagina da `1` a `2` e aggiungere, se ti sta comodo in basso, il breve riquadro *Context and audience*).
+
+## Question
+
+Ma anche il titolo di adesso riassume bene i 3 risultati, dato che Livigno è sempre in testa.
+
+## Answer
+
+Assolutamente sì! Hai completamente ragione: tenere il titolo che hai già messo nella copertina (*"LIVIGNO: THE HIGHEST LIFT CAPACITY AND THE MOST WINTER OVERNIGHT STAYS IN THE PROVINCE OF SONDRIO"*) è perfettamente sensato, incisivo e coerente con tutti e tre i risultati.
+
+Ecco perché funziona benissimo così com'è:
+
+* **Risponde direttamente e concretamente al template:** il corso suggerisce un titolo dichiarativo corto che esprima subito la risposta principale (*"A title that says your answer"*), sul modello esatto dell'esempio nella slide (*«Lake: the fewest visits, the most visits per resident»*).
+* **È fattualmente vero per tutto il progetto:** Livigno è in testa sia nei pernottamenti invernali (`Q1`, ~1,08M contro i ~228k di Bormio), sia nella portata oraria degli impianti (`Q2`, 43.518 pers/ora pur avendo 9 impianti senza portata), sia nella crescita post-pandemia (`Q3`, +67,9% dal 2019/20 al 2024/25).
+* **Nessun conflitto con la `Q1` della Slide 2:** il titolo della copertina serve a riassumere la sintesi complessiva dell'intero elaborato (e il sottotitolo cita già sia *ski lift infrastructure* sia *winter overnight stays*), mentre la `Q1` resta giustamente focalizzata solo sulle presenze invernali per isolare una singola domanda chiara.
+
+Lascia pure quel titolo in copertina (applicando solo quei 4 micro-ritocchi formali su `Repository:`, parentesi quadre e `.git`), così copertina e Slide 2 sono già pronte e puoi passare alla Slide 3 (*Section 2 · Data & Sources*)!
+
+
+
+
+---
+- **Date:** 26 Dec 2026
 ---
 
 ## Question
